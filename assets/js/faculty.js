@@ -59,3 +59,13 @@ for (const button of document.querySelectorAll("[data-copy-bio]")) {
     }
   });
 }
+
+// Only count visits to the public GitHub Pages site.
+if (location.origin === "https://cf-kwong.github.io") {
+  const counter = document.createElement("script");
+  counter.async = true;
+  counter.src = "https://gc.zgo.at/count.js";
+  counter.dataset.goatcounter = "https://cf-kwong.goatcounter.com/count";
+  counter.dataset.goatcounterSettings = JSON.stringify({ no_events: true, referrer: "" });
+  document.head.appendChild(counter);
+}
