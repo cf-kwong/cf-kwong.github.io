@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280">
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0v22" fill="none" stroke="#77afc1" stroke-width=".6" opacity=".18"/>
+    </pattern>
+    <linearGradient id="road" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#192e43"/><stop offset="1" stop-color="#223b51"/>
+    </linearGradient>
+    <linearGradient id="trailer" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#7898b3"/><stop offset="1" stop-color="#456886"/>
+    </linearGradient>
+    <g id="tire" stroke-linejoin="round">
+      <ellipse cx="0" cy="0" rx="5" ry="6.2" fill="#0b1e34" stroke="#8ca9bf" stroke-width="1"/>
+      <ellipse cx="0" cy="0" rx="1.9" ry="2.8" fill="#b3c9d6"/>
+    </g>
+    <g id="truck" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-3 49l120 0 16-10-115-1z" fill="#091f38" opacity=".75"/>
+      <path d="M4 41h90v5H4z" fill="#152b42" stroke="#94adc0"/>
+      <path d="M0 0h74l12-8H12z" fill="#bdd2df" stroke="#d4e5ed" stroke-width="1.1"/>
+      <path d="M0 0h74v35H0z" fill="url(#trailer)" stroke="#d4e5ed" stroke-width="1.2"/>
+      <path d="M74 0l12-8v35l-12 8z" fill="#314e69" stroke="#aec4d4" stroke-width="1"/>
+      <path d="M3 3h68M3 31h68" stroke="#a5c0d2" stroke-width=".9"/>
+      <path d="M8 7v19m6-19v19m6-19v19m6-19v19m6-19v19m6-19v19m6-19v19m6-19v19m6-19v19m6-19v19m6-19v19" stroke="#9cb8ca" stroke-width=".72" opacity=".8"/>
+      <path d="M1 35h72v3H1z" fill="#213b56" stroke="#9bb7c9" stroke-width=".8"/>
+      <path d="M8 37h14m27 0h14" stroke="#ffcf83" stroke-width="1.4"/>
+      <path d="M68 41h23v5H68z" fill="#6e92ab" stroke="#b3c8d7" stroke-width=".8"/>
+      <path d="M90 11h13l8 7 5 11v13h-5c-1-7-11-8-14 0h-9V17z" fill="#92b0c4" stroke="#daebf2" stroke-width="1.3"/>
+      <path d="M90 11l10-7h13l8 7-10 7-8-7z" fill="#d1dfe7" stroke="#c8dce8" stroke-width="1"/>
+      <path d="M111 18l10-7 6 12-11 6z" fill="#294c6b" stroke="#c5dae8" stroke-width="1"/>
+      <path d="M116 29l11-6v13l-11 6z" fill="#557994" stroke="#bdd4e1" stroke-width="1.1"/>
+      <path d="M92 15h9l7 7 1 4H92z" fill="#244462" stroke="#cee0ea" stroke-width=".9"/>
+      <path d="M91 28v10m1-10h3m7 1h9" fill="none" stroke="#4d6c84" stroke-width="1.1"/>
+      <path d="M118 33l7-4m-7 7l7-4" stroke="#173954" stroke-width="1.2"/>
+      <path d="M115 31l3-1M123 27l3-1" stroke="#ffd284" stroke-width="1.8"/>
+      <use href="#tire" x="12" y="43"/><use href="#tire" x="23" y="43"/>
+      <use href="#tire" x="79" y="43"/><use href="#tire" x="105" y="43"/>
+    </g>
+    <g id="signal" fill="none" stroke="#ffd284" stroke-linecap="round" stroke-width="2.4">
+      <circle r="2" fill="#ffd284" stroke="none"/>
+      <path d="M5-4q5 4 0 8m4-12q9 8 0 16m4-20q13 12 0 24"/>
+    </g>
+  </defs>
+  <path fill="#101e30" d="M0 0h600v280H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v280H0z"/>
+  <g transform="rotate(-10 300 145)">
+    <path d="M-55 111h720v104H-55z" fill="url(#road)"/>
+    <path d="M-55 114h720m-720 97h720" fill="none" stroke="#84a3bf" stroke-width="1.4" opacity=".75"/>
+    <path d="M-55 164h720" stroke="#9cb9cf" stroke-dasharray="23 20" stroke-width="2" opacity=".8"/>
+    <path d="M-55 106h720m-720 115h720" stroke="#6e8ea8" stroke-width=".9" opacity=".54"/>
+    <use href="#truck" x="45" y="91"/><use href="#truck" x="237" y="91"/><use href="#truck" x="429" y="91"/>
+    <use href="#signal" x="194" y="104"/><use href="#signal" x="386" y="104"/>
+  </g>
+</svg>
